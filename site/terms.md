@@ -7,7 +7,7 @@ description: The terms for using DevOps Medium and buying its courses, covering 
 
 # Terms of Use
 
-_Last updated: November 15, 2026_
+_Last updated: December 2, 2026_
 
 These terms apply to your use of [devopsmedium.com](https://devopsmedium.com), its content, and the DevOps Medium repositories on GitHub. DevOps Medium ("we", "us") is run by Nabeel Hassan, an individual based in Pakistan. By using the site you agree to these terms. If you don't agree, please don't use the site.
 
@@ -19,6 +19,7 @@ These terms apply to your use of [devopsmedium.com](https://devopsmedium.com), i
 - To the extent the law allows, **we are not liable** for any loss or damage from using the content.
 - **Docs are always free.** Some courses are paid: you buy each one once, through our reseller **Paddle**, at a price that depends on your country. Paid course lessons are for your personal use only.
 - **Refunds are given as store-credit vouchers**, not cash, if you've completed less than 20% of the course, except where the law gives you a right to a refund. See [Refunds and Vouchers](#refunds-and-vouchers).
+- Some paid courses come with **private labs** (a GitHub repository or a zip), under the same personal licence. **Courses bought on Udemy are governed by Udemy's terms.**
 
 ## Educational Content Only
 
@@ -50,6 +51,7 @@ Nothing in these terms limits or excludes liability that can't be limited or exc
 
 - **Docs:** the written content (tutorials, lab manuals, projects and articles) is licensed under [Creative Commons Attribution-NonCommercial-ShareAlike 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). You may share and adapt it for non-commercial purposes if you credit DevOps Medium with a link to the original page and share your adaptations under the same licence. The source is mirrored in [DevOps-Medium/docs](https://github.com/DevOps-Medium/docs).
 - **Paid courses:** the lessons of paid courses are **not** covered by the Creative Commons licence. See [Paid Course Content](#paid-course-content).
+- **Course labs:** the private labs of paid courses (repositories and zips) are under the same personal licence as the paid lessons, **not** MIT. See [Course Labs](#course-labs).
 - **Scripts:** the scripts in [DevOps-Medium/scripts](https://github.com/DevOps-Medium/scripts) are licensed under the [MIT License](https://github.com/DevOps-Medium/scripts/blob/main/LICENSE), including for commercial use.
 - **Name and logo:** "DevOps Medium", the logo and the site's design are not covered by these licences. Don't use them in a way that suggests we endorse you or your work.
 - **Third-party material:** product names, logos and trademarks of tools and cloud providers belong to their owners. Mentioning them doesn't imply any affiliation or endorsement.
@@ -80,6 +82,8 @@ You don't need an account to read the site or take a free course. A free learner
 
 Docs are always free. Some courses are free too. Paid courses go deeper than the public docs, and each paid course has at least one free preview lesson. A course page shows what the course covers, its level, its estimated time and its price before you buy.
 
+Some courses listed on the site are video courses on **Udemy**. Courses bought on Udemy are governed by Udemy's terms: Udemy sets their prices, coupons and refunds, and the rest of this section (prices, the early-bird offer, access, labs, vouchers) applies only to courses bought on DevOps Medium. Links to Udemy may carry our instructor referral code.
+
 ### Our Reseller: Paddle
 
 Our order process is conducted by our online reseller Paddle.com. Paddle.com is the Merchant of Record for all our orders. Paddle provides all customer service inquiries relating to payment and handles returns. When you buy a course, you buy it from Paddle, and Paddle's [Buyer Terms](https://www.paddle.com/legal/checkout-buyer-terms) apply to the purchase alongside these terms. Paddle takes your payment, charges any sales tax or VAT that applies, and sends you the receipt. For questions about a charge, contact Paddle through the link in your receipt or at [paddle.net](https://paddle.net). For questions about a course, or to ask for a refund voucher, contact us.
@@ -96,30 +100,32 @@ Our order process is conducted by our online reseller Paddle.com. Paddle.com is 
 - A course you buy is for **you alone**, on your account. You can open its lessons whenever you're signed in.
 - Your access lasts **for as long as we offer the course**. We update courses as tools change, and may add, change or retire lessons. If we stop offering a paid course, we'll email you at least 30 days before your access ends.
 - Your course progress and quiz results follow the rules in [Accounts](#accounts).
+- If the course has labs, you get them as described in [Course Labs](#course-labs).
 
 ### Paid Course Content
 
-The lessons of paid courses are ours or our authors'. We give you a personal, non-transferable licence to read them and use what you learn, including running and adapting their code on your own systems or your employer's. You may not copy, share, resell or publish the lessons, in whole or in large parts, or give anyone else access to your account. Scripts we publish in [DevOps-Medium/scripts](https://github.com/DevOps-Medium/scripts) stay under the MIT License wherever they appear. If you break this licence, we may end your access without a refund or voucher.
+The lessons of paid courses, and their labs, are ours or our authors'. We give you a personal, non-transferable licence to read them and use what you learn, including running and adapting their code on your own systems or your employer's. You may not copy, share, resell or publish the lessons or the labs, in whole or in large parts, or give anyone else access to your account. Scripts we publish in the public [DevOps-Medium/scripts](https://github.com/DevOps-Medium/scripts) repository stay under the MIT License wherever they appear. If you break this licence, we may end your access without a refund or voucher.
+
+### Course Labs
+
+Some paid courses come with labs: code and configuration for the course's projects, in a private GitHub repository (one per course) and as a zip you can download from [your account page](/account).
+
+- **The repository:** to get it, connect a GitHub account to your DevOps Medium account. We invite that GitHub account to the repository with read-only access, and you must accept the invitation on GitHub. Access is tied to that GitHub account (renaming it keeps access). GitHub's own terms apply to your use of GitHub. GitHub limits how many invitations we can send each day, so an invitation can take a day to arrive.
+- **The zip:** if you don't use GitHub, download the labs as a zip instead. We log each download (see the [Privacy Policy](/privacy)).
+- **When access ends:** we remove your access to the labs repository, and the zip stops being available to you, when your access to the course ends: when we issue a refund voucher for it, when Paddle refunds the purchase, when a chargeback reverses the payment, when you delete your account, or when we retire the course (at the end of the 30 days' notice). Disconnecting the GitHub account from your DevOps Medium account also removes repository access; connecting a GitHub account again restores it while you still have the course. Removals run daily, so they can take up to a day.
+- **Copies you made:** copies you've already cloned or downloaded stay with you, under the personal licence above: keep them for yourself and don't share them.
 
 ### Your Right to Cancel
 
-If you live in the European Union, the European Economic Area, Switzerland or the UK, or another country whose law gives you a right to cancel online purchases, you normally have a period (usually 14 days) to cancel and get your money back. Paid course lessons are digital content you can open straight away, so at checkout you ask for immediate access and acknowledge that you **lose this right once you open a paid lesson**. Until you do, you can cancel within the legal period for a full refund through Paddle. Where your local law gives you a right to cancel that can't be waived in this way, that law applies.
+Your legal right to cancel, and how you give it up when you ask for immediate access at checkout, are explained in our [Refund Policy](/refund-policy#your-right-to-cancel), which is part of these terms.
 
 ### Refunds and Vouchers
 
-Except where the law gives you a right to a refund, we don't give cash refunds. Instead, we offer store-credit vouchers:
-
-- **Who can get one:** you can ask for a voucher for a course you bought if you've completed **less than 20%** of its lessons, measured by the progress saved on your account. Courses bought with a voucher, in whole or in part, aren't eligible.
-- **How:** email <hello@devopsmedium.com> from the address on your account, or use the [contact form](/contactus), naming the course.
-- **What you get:** a voucher worth the amount you paid for the course, in US dollars. Your access to that course ends when we issue the voucher.
-- **How long it lasts:** your first voucher is valid for 30 days, your second for 14 days and your third for 7 days. Each account can receive at most 3 vouchers; after the third, we don't issue more.
-- **How to use it:** a voucher is personal. Only the account it was issued to can use it, once, towards any other course. If the course costs less than the voucher, the rest is lost. Vouchers have no cash value, can't be transferred or exchanged for money, and are cancelled when they expire or when you delete your account.
-
-Nothing here limits your rights where a course is faulty or isn't as described, or any other right to a refund that your local law gives you as a consumer. Paddle may also refund a purchase under its own policies; if it does, your access to that course ends.
+Except where the law gives you a right to a refund, we don't give cash refunds: we offer store-credit vouchers instead. Who can get one, how to ask, and how vouchers work are set out in our [Refund Policy](/refund-policy#refunds-and-vouchers), which is part of these terms. Nothing in it limits your rights where a course is faulty or isn't as described, or any other right to a refund that your local law gives you as a consumer.
 
 ### Payment Disputes and Misuse
 
-If you dispute a payment with your bank or card issuer (a chargeback), we may suspend access to the course while the dispute is open, and end it if the payment is reversed. We may refuse a voucher, cancel a voucher or end access when a refund, voucher or price is obtained by misuse, such as repeated buy-and-refund patterns, shared accounts or a false country.
+Chargebacks and misuse of refunds, vouchers or prices are covered in our [Refund Policy](/refund-policy#payment-disputes): we may suspend or end access, or refuse or cancel a voucher, as it describes.
 
 ## Third-Party Sites and Services
 

@@ -7,7 +7,7 @@ description: What data DevOps Medium collects and why, course purchases through 
 
 # Privacy Policy
 
-_Last updated: November 15, 2026_
+_Last updated: December 2, 2026_
 
 This policy explains what personal data DevOps Medium ("we", "us") collects when you use [devopsmedium.com](https://devopsmedium.com), why we collect it, and the choices you have. If you have questions, email <hello@devopsmedium.com>.
 
@@ -19,6 +19,7 @@ DevOps Medium is run by Nabeel Hassan, an individual based in Pakistan, who deci
 
 - You can read every tutorial, lab manual and article, and take every free course, without an account.
 - Paid courses are sold by our reseller **Paddle**, which handles your payment details; we never see your card. We keep a record of what you bought, any refund vouchers, and what tax and accounting law requires.
+- If a course you bought has labs, we send your GitHub account's ID and username to GitHub to give you access to the labs repository, and we log when you download the labs zip (kept 90 days).
 - If you create a free account, we keep your email address, course progress and quiz results so they follow you across devices. You can download or delete them at any time from [your account page](/account).
 - When you contact us, we use what you send only to reply to you.
 - We measure how the site is used with Cloudflare Web Analytics (no cookies) and Google Analytics (cookies you can turn off).
@@ -62,7 +63,7 @@ You can create a free account to keep your course progress and quiz results on e
 - **Your learning record**: which lessons you completed and when, and each quiz attempt (your answers and score). Progress saved in your browser before you signed in is added to your account.
 - **Sign-in records** kept by our sign-in provider, Supabase, for security: when you signed in, your IP address and browser.
 
-Your account is private: it isn't shown to other people and we don't use it for advertising. We keep it until you delete it. On [your account page](/account) you can download your data as a file and delete your account. Deleting it removes your account, profile, progress and quiz results from our database straight away. Copies in our database provider's backups are overwritten within a few weeks. Progress saved in your browser stays until you clear your browser data.
+Your account is private: it isn't shown to other people and we don't use it for advertising. We keep it until you delete it. On [your account page](/account) you can download your data as a file and delete your account. Deleting it removes your account, profile, progress and quiz results from our database straight away. The exceptions are the purchase records the law requires us to keep and the record of any course labs access, including your GitHub user ID (see [Course Purchases](#course-purchases) and [Course Labs](#course-labs)). Copies in our database provider's backups are overwritten within a few weeks. Progress saved in your browser stays until you clear your browser data.
 
 ### Course Purchases
 
@@ -71,11 +72,21 @@ Paid courses are sold through **Paddle**, our reseller and Merchant of Record. W
 From Paddle, we receive and keep with your account:
 
 - **The purchase**: which course, when, the Paddle transaction and customer IDs, the price, currency, tax, discount and country, and whether it was paid, refunded or disputed.
-- **Your email address and country** as you gave them at checkout, to match the purchase to your account and to show you the right price.
 
-We also keep the **refund vouchers** we issue you (amount, validity, and whether and when they were used), your **refund requests** and our replies, and the share of each paid course you've completed, which decides whether you can get a voucher (see the [Terms of Use](/terms#refunds-and-vouchers)).
+We match a purchase to your account with our own reference, not your email address. We send Paddle your account's email address so the checkout is filled in for you, but we don't keep the email address you enter at checkout. To show you the right price, we use the country our hosting provider derives from your IP address, without storing it.
+
+We also keep the **refund vouchers** we issue you (amount, validity, and whether and when they were used), your **refund requests** and our replies, and the share of each paid course you've completed, which decides whether you can get a voucher (see the [Refund Policy](/refund-policy#refunds-and-vouchers)).
 
 We keep purchase and voucher records for as long as you have access to the course, and afterwards for as long as tax, accounting or consumer law requires us to keep them, or as we need them to deal with a dispute, refund or chargeback: up to six years after the purchase. If you delete your account, your access and unused vouchers end straight away, and we keep only the purchase records the law requires, separated from your learning data.
+
+### Course Labs
+
+Some paid courses come with labs: a private GitHub repository and a zip (see the [Terms of Use](/terms#course-labs)).
+
+- **The labs repository:** when you have the course and a GitHub account connected to your DevOps Medium account, we use your GitHub user ID and username (from that connection) to invite you to the repository as a read-only collaborator. GitHub receives them and handles your use of the repository as an independent controller under the [GitHub Privacy Statement](https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement). We keep a record of the access: your GitHub user ID and username, the course, when we invited you, when you accepted, and when and why we removed it. We remove your access when your access to the course ends, or when you disconnect that GitHub account. If you delete your account, we start removing your repository access straight away (if GitHub can't be reached, we retry daily). The access record, including your GitHub user ID, is kept with your purchase records (above), even after you delete your account. Changes to access records are also written to our change log, which can't be edited or deleted and is kept for as long as we run the site, so we can show how and when access was given and removed.
+- **The labs zip:** each time you download it, we log your account, the course and the time (not your IP address), to spot accounts shared to give the labs to others. The log is deleted after 90 days. The zip itself is stored with our hosting provider, Cloudflare.
+
+Your [data export](/account) includes your purchases, your labs access and your labs downloads.
 
 ### Staff Accounts
 
@@ -128,13 +139,14 @@ Non-personalised ads can still use cookies for frequency capping, aggregated rep
 - **To reply to you** when you contact us: our legitimate interest in answering your request, or steps you asked us to take.
 - **To provide your learner account**, including saving your progress and quiz results: our agreement with you (the [Terms of Use](/terms)) when you create an account.
 - **To sell you courses, give you access and handle refund vouchers**: our agreement with you (the [Terms of Use](/terms)).
+- **To give you the labs of a course you bought** (the GitHub invitation and the zip): our agreement with you. **To log labs downloads**: our legitimate interest in stopping paid content being shared.
 - **To keep purchase records** that tax, accounting and consumer law require: our legal obligations. To deal with disputes, chargebacks and misuse of prices or vouchers: our legitimate interest in protecting our business.
 - **To run and secure the site**, including sign-in records, staff accounts and cookieless analytics: our legitimate interest in a working, safe website that we can improve.
 - **To show ads and use analytics cookies**: in the European Economic Area, the UK and Switzerland, your consent, which you can withdraw at any time. Elsewhere, our legitimate interest in funding free content and improving it, and you can opt out at any time.
 
 ## Sharing and International Transfers
 
-We share data only with the service providers that run the site for us: Cloudflare (hosting, security, spam protection, analytics), Supabase (database and sign-in), Google (Gmail for contact form messages, Analytics, advertising, and sign-in with Google when you choose it), GitHub and Microsoft (sign-in with their accounts, when you choose it). When you buy a course, Paddle, our reseller, receives the details you give at checkout as an independent controller, and sends us the purchase details described above. We're based in Pakistan, and these providers may process data in other countries, including the United States. Where required, they protect it with appropriate safeguards such as standard contractual clauses.
+We share data only with the service providers that run the site for us: Cloudflare (hosting, security, spam protection, analytics), Supabase (database and sign-in), Google (Gmail for contact form messages, Analytics, advertising, and sign-in with Google when you choose it), GitHub and Microsoft (sign-in with their accounts, when you choose it). When you buy a course, Paddle, our reseller, receives the details you give at checkout as an independent controller, and sends us the purchase details described above. When you get access to a course's labs repository, GitHub receives your GitHub user ID and username, also as an independent controller. We're based in Pakistan, and these providers may process data in other countries, including the United States. Where required, they protect it with appropriate safeguards such as standard contractual clauses.
 
 ## Your Rights
 
